@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m http.server 8080 --bind 127.0.0.1)",
+      "Bash(npx --version)",
+      "Bash(where python3 *)",
+      "Bash(where python *)",
+      "Bash(where node *)",
+      "Bash(where php *)",
+      "PowerShell(python3 --version 2>&1)",
+      "PowerShell(Get-Command node, python, python3, php, ruby -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command python -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command ruby -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command php -ErrorAction SilentlyContinue)",
+      "PowerShell(Start-Process \"a:\\\\Escritorio\\\\Documentos\\\\Proyectos Claude\\\\Cronicles of Tibia\\\\tibia-rpg-v4.html\")"
+    ]
+  }
+}
